@@ -83,13 +83,6 @@ return {
         }))
       end
 
-      -- local function bordered_signature_help(_opts)
-      --   _opts = _opts or {}
-      --   return vim.lsp.buf.signature_help(vim.tbl_deep_extend("force", _opts, {
-      --     border = "rounded",
-      --   }))
-      -- end
-
       local capabilities = vim.lsp.protocol.make_client_capabilities()
       capabilities = require('cmp_nvim_lsp').default_capabilities(capabilities)
 
@@ -161,9 +154,9 @@ return {
         "bashls",
         "clangd",
         "jsonls",
-        "pyright",
         "rust_analyzer",
         "ruff",
+        "ty",
         "lua_ls",
       },
     }

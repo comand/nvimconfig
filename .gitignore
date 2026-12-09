@@ -1,2 +1,3 @@
 spell
-site*
+/lua/config/site
+/lua/plugins/site.lua

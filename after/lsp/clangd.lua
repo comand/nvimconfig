@@ -30,7 +30,6 @@ return {
       '.clang-format',
       'compile_commands.json',
       '.git',
-      'SConstruct.options',
     },
   },
 }
