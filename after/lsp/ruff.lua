@@ -7,6 +7,7 @@ return require("config.site_lsp").extend("ruff", {
     settings = {
       lint = {
         select = {"E", "F", "UP", "B", "SIM"},
+        ignore = {"E501"},
       },
     },
   },
